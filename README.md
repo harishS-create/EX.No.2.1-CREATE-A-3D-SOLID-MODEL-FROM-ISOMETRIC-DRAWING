@@ -1,8 +1,8 @@
 # EX.No.2.1  CREATE A 3D SOLID MODEL FROM ISOMETRIC DRAWING
-## Date:
+## Date:03 DECEMBER 2026
 
-## AIM
-To create a 3Dmodel from the given isometric drawing using fusion 360 tool. 
+## AIM:
+To design and develop a 3D solid model of a camera using CAD software and generate the required drawing views.
 
 ## REQUIREMENTS
 1. Autodesk fusion 360
@@ -11,66 +11,34 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE
+Step 1: Open the CAD software and create a new part or design file. 
 
- ### STEP-1:  Start the sketch command
+Step 2: Select the required sketch plane and draw a rectangle to form the main camera body.
 
-   Select Sketch > Create Sketch.
+Step 3: Use the Extrude command to give the rectangular sketch the required thickness and create the base solid.
 
- ### STEP-2:  Select the Sketch Plane
+Step 4: Create a circular sketch on the front face and extrude it outward to form the camera lens.
 
-   Select the Front (XZ) Plane
+Step 5: Add the top rectangular raised features by sketching their profiles and extruding them from the top face.
 
-### STEP-3: Create a Rectangle 
+Step 6: Create the circular button or dial on the top surface using a circle sketch and an extrusion.
 
-   1.	Select Sketch > Rectangle > Center Rectangle.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the rectangle.
-   4.	Type the Tab button and enter the values 100 mm and 60mm for the width and height respectively.
-   5.	Click again to place the rectangle.
-   6.	Click Finish Sketch after completing.
+Step 7: Add the remaining small details and cut-outs shown in the reference drawing using suitable sketch and feature
+tools.
 
- ### STEP-4: Extrude Rectangle in XZ Plane
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 30mm. 
-   5.	Press ENTER to accept the value.
+Step 8: Apply appropriate dimensions and check the alignment and placement of all features.
 
- ### STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
- ### STEP-6: Select the Sketch Plane
-   Select the FRON SURFACE of rectangular block 
- ### STEP-7: Create a CIRCLE 
-   1.	Select Sketch >CIRCLE  > CENTER CIRCLE.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the CIRCLE.
-   4.	Type the Tab button and enter the value DIA 100mm .
-   5.	Click again to place the circle.
-   6.	Click Finish Sketch after completing.
+Step 9: Generate the front, side, top, and isometric views of the completed camera model.
 
- ### STEP-8:  Extrude CIRCLE 
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 20mm. 
-   5.	Press ENTER to accept the value.
+Step 10: Save the CAD model and export the final drawing for submission.
 
- ### STEP-9: Start the sketch command
-   Select Sketch > Create Sketch.
-   
- ### STEP-10: Select the Sketch Plane
-   Select the TOP SURFACE OF RECTANGLE.
-   
- ### STEP-11: Create a line
-	1.Select Line command.
-	2. Draw the projections in the diagram 
-	3. Click Finish Sketch.
-	4. extrude the sketch.
 
-## INPUT
-![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
+## INPUT:
+<img width="350" height="253" alt="exercise 2 1" src="https://github.com/user-attachments/assets/b38b8ebd-7d27-4446-89ce-2f41135e397c" />
 
-## OUTPUT
+
+## OUTPUT:
+<img width="2382" height="1684" alt="Analysis output 1" src="https://github.com/user-attachments/assets/12dab4f4-c107-41b7-a0ab-9e91046e61d9" />
 
 ## RESULT: 
  Thus, the 3D model is created from given isometric drawing.
